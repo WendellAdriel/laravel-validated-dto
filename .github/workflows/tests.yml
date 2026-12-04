@@ -34,6 +34,11 @@ jobs:
                   php-version: ${{ matrix.php }}
                   coverage: none
 
+            # Every Laravel 11 release now has a security advisory, which Composer blocks by default.
+            - name: Allow Laravel 11 despite its advisories
+              if: matrix.laravel == '11.*'
+              run: composer config policy.advisories.block false
+
             - name: Install dependencies
               run: |
                 composer require "laravel/framework:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" "nesbot/carbon:>=2.62.1" --no-interaction --no-update
