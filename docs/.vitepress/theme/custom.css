@@ -91,6 +91,10 @@
   padding-top: 20px;
 }
 
+.vp-doc h2 .header-anchor {
+  top: 20px;
+}
+
 /* Feature cards are paper slips with a ruled header strip. */
 .VPHome .VPFeatures .VPFeature {
   border: 1px solid var(--vp-c-divider);
