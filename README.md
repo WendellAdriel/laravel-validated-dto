@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://github.com/wendelladriel/laravel-validated-dto/raw/main/art/laravel-validated-dto-banner.png" alt="Validated DTO for Laravel" height="300"/>
+    <img src="https://github.com/wendelladriel/laravel-validated-dto/raw/main/docs/public/icon.png" alt="Validated DTO for Laravel" height="160"/>
     <p>
         <h1>Validated DTO for Laravel</h1>
         Data Transfer Objects with validation for Laravel applications
