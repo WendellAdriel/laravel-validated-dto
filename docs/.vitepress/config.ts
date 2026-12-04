@@ -8,9 +8,13 @@ export default defineConfig({
   description: 'Data Transfer Objects with validation for Laravel applications',
   base,
   head: [
+    ['link', { rel: 'icon', href: `${base}favicon.ico`, sizes: '48x48' }],
+    ['link', { rel: 'icon', type: 'image/png', href: `${base}favicon-32x32.png`, sizes: '32x32' }],
+    ['link', { rel: 'apple-touch-icon', href: `${base}apple-touch-icon.png` }],
+    ['meta', { name: 'theme-color', content: '#14213d' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
-    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Cascadia+Code:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap' }],
+    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: 'Validated DTO for Laravel' }],
     ['meta', { property: 'og:description', content: 'Data Transfer Objects with validation for Laravel applications' }],
@@ -22,13 +26,19 @@ export default defineConfig({
   ],
   markdown: {
     theme: {
-      light: 'catppuccin-latte',
-      dark: 'catppuccin-mocha',
+      light: 'one-light',
+      dark: 'night-owl',
     },
   },
   themeConfig: {
+    logo: '/icon.png',
+    nav: [
+      { text: 'Guide', link: '/getting-started/installation' },
+      { text: 'Validation Rules', link: '/basics/defining-validation-rules' },
+      { text: 'Casting', link: '/type-casting/introduction' },
+    ],
     sidebar: [
-      { text: 'Overview', link: '/' },
+      { text: 'Overview', link: '/overview' },
       {
         text: 'Getting Started',
         items: [

@@ -1,33 +1,251 @@
+/* Manifest: navy ink on shipping paper, with a green inspection stamp. */
 :root {
-  --vp-font-family-base: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
-  --vp-font-family-mono: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --vp-font-family-base: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+  --vp-font-family-mono: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --mf-navy: #14213d;
+  --mf-stamp: #25823c;
+  --mf-stamp-soft: rgba(37, 130, 60, 0.12);
+  --mf-rule: rgba(20, 33, 61, 0.18);
 
   --vp-c-brand-1: #25823c;
   --vp-c-brand-2: #2fa64d;
   --vp-c-brand-3: #3bc35b;
   --vp-c-brand-soft: rgba(59, 195, 91, 0.16);
+
+  --vp-c-bg: #f6f1e4;
+  --vp-c-bg-alt: #efe8d6;
+  --vp-c-bg-soft: #ebe3cf;
+  --vp-c-divider: #ddd3bb;
+  --vp-c-text-1: #14213d;
+
+  --vp-home-hero-name-color: var(--mf-navy);
+  --vp-home-hero-image-background-image: radial-gradient(circle at 40% 45%, rgba(59, 195, 91, 0.35), rgba(20, 33, 61, 0.25) 60%, transparent 72%);
+  --vp-home-hero-image-filter: blur(56px);
+
+  --vp-button-brand-bg: var(--mf-navy);
+  --vp-button-brand-hover-bg: #22335a;
+  --vp-button-brand-active-bg: #0c1529;
+
+  --vp-custom-block-tip-bg: var(--mf-stamp-soft);
+  --vp-custom-block-tip-border: transparent;
 }
 
 .dark {
+  --mf-navy: #e9e1cc;
+  --mf-stamp: #71df8f;
+  --mf-stamp-soft: rgba(113, 223, 143, 0.12);
+  --mf-rule: rgba(233, 225, 204, 0.16);
+
+  --vp-c-bg: #0e1628;
+  --vp-c-bg-alt: #0a1120;
+  --vp-c-bg-soft: #152038;
+  --vp-c-bg-elv: #152038;
+  --vp-c-divider: #22304d;
+  --vp-c-gutter: #070c17;
+  --vp-c-text-1: #ece6d6;
+
   --vp-c-brand-1: #86ee8b;
   --vp-c-brand-2: #71df8f;
   --vp-c-brand-3: #3bc35b;
   --vp-c-brand-soft: rgba(59, 195, 91, 0.18);
+
+  --vp-button-brand-bg: #3bc35b;
+  --vp-button-brand-hover-bg: #71df8f;
+  --vp-button-brand-active-bg: #2fa64d;
+  --vp-button-brand-text: #0e1628;
+  --vp-button-brand-hover-text: #0e1628;
+  --vp-button-brand-active-text: #0e1628;
 }
 
+/* Condensed, heavy headings, like a freight label. */
 .vp-doc h1,
 .vp-doc h2,
 .vp-doc h3,
-.vp-doc h4,
-.vp-doc h5,
-.vp-doc h6 {
-  font-weight: 700;
+.VPHero .name,
+.VPFeature .title {
+  font-weight: 800;
   letter-spacing: -0.02em;
 }
 
-.vp-doc code,
-.vp-doc pre,
-.vp-doc kbd,
-.vp-doc samp {
+.VPHero .name {
+  font-size: 58px;
+  line-height: 1.02;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+
+.VPHero .text {
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+}
+
+.VPHero .name,
+.VPHero .text {
+  text-wrap: balance;
+}
+
+/* Section titles sit on a double rule, like a form's section header. */
+.vp-doc h2 {
+  border-top: 3px double var(--mf-rule);
+  padding-top: 20px;
+}
+
+/* Feature cards are paper slips with a ruled header strip. */
+.VPHome .VPFeatures .VPFeature {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 4px;
+  background:
+    linear-gradient(var(--mf-navy), var(--mf-navy)) top / 100% 6px no-repeat,
+    var(--vp-c-bg-alt);
+  box-shadow: 0 1px 0 var(--vp-c-divider), 0 10px 24px -18px rgba(20, 33, 61, 0.45);
+}
+
+.VPFeature .title {
+  text-transform: uppercase;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+}
+
+.VPFeature .details {
+  font-size: 14px;
+}
+
+/* Tables read like a manifest ledger. */
+.vp-doc table {
+  border-collapse: collapse;
+  border: 1px solid var(--mf-rule);
+}
+
+.vp-doc th {
   font-family: var(--vp-font-family-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--vp-c-bg);
+  background: var(--mf-navy);
+}
+
+.vp-doc tr:nth-child(2n) {
+  background: var(--mf-stamp-soft);
+}
+
+.vp-doc :not(pre) > code {
+  color: var(--vp-c-text-1);
+  background: var(--mf-stamp-soft);
+  border-radius: 3px;
+}
+
+/* The manifest strip under the hero: raw input, rules, typed DTO. */
+.mf-manifest {
+  position: relative;
+  max-width: 1152px;
+  margin: 8px auto 0;
+  padding: 0 24px 40px;
+}
+
+.mf-manifest-label {
+  font-family: var(--vp-font-family-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--mf-stamp);
+  margin-bottom: 12px;
+}
+
+.mf-manifest ol {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 2px solid var(--mf-navy);
+  border-radius: 4px;
+  background: var(--vp-c-bg-alt);
+}
+
+.mf-manifest li {
+  padding: 16px 18px 18px;
+  min-width: 0;
+}
+
+.mf-manifest li + li {
+  border-left: 1px dashed var(--mf-rule);
+}
+
+.mf-manifest-step {
+  display: block;
+  font-family: var(--vp-font-family-mono);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--vp-c-text-2);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--mf-rule);
+}
+
+.mf-manifest pre {
+  margin: 0;
+  overflow-x: auto;
+}
+
+.mf-manifest code {
+  font-family: var(--vp-font-family-mono);
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--vp-c-text-1);
+}
+
+/* The inspection stamp, pressed slightly off-square over the last sheet. */
+.mf-stamp {
+  position: absolute;
+  right: 48px;
+  bottom: 18px;
+  padding: 4px 14px;
+  font-family: var(--vp-font-family-mono);
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--mf-stamp);
+  border: 3px solid var(--mf-stamp);
+  border-radius: 6px;
+  background: var(--vp-c-bg);
+  transform: rotate(-6deg);
+  opacity: 0.92;
+}
+
+@media (max-width: 768px) {
+  .mf-manifest ol {
+    grid-template-columns: 1fr;
+  }
+
+  .mf-manifest li + li {
+    border-left: none;
+    border-top: 1px dashed var(--mf-rule);
+  }
+
+  .VPHero .name {
+    font-size: 40px;
+  }
+}
+
+/* PHP reads better without arrow ligatures. */
+code,
+pre {
+  font-variant-ligatures: none;
+}
+
+:root {
+  --vp-button-alt-bg: #e6dcc4;
+  --vp-button-alt-hover-bg: #ddd1b5;
+  --vp-button-alt-text: var(--mf-navy);
+  --vp-button-alt-hover-text: var(--mf-navy);
+}
+
+.dark {
+  --vp-button-alt-bg: #1b2844;
+  --vp-button-alt-hover-bg: #233457;
 }
