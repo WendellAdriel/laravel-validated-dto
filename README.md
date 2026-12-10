@@ -1,7 +1,7 @@
 <div align="center">
-    <img src="https://github.com/wendelladriel/laravel-validated-dto/raw/main/docs/public/icon.png" alt="Validated DTO for Laravel" height="160"/>
+    <img src="https://github.com/wendelladriel/laravel-validated-dto/raw/main/docs/public/icon.png" alt="Validated DTO for Laravel PHP" height="160"/>
     <p>
-        <h1>Validated DTO for Laravel</h1>
+        <h1>Validated DTO for Laravel PHP</h1>
         Data Transfer Objects with validation for Laravel applications
     </p>
 </div>
@@ -113,7 +113,7 @@ Please see the [changelog](https://laravel-validated-dto.wendelladriel.com/getti
 
 ## Contributing
 
-Thank you for considering contributing to Validated DTO for Laravel! You can read the contribution guide [here](CONTRIBUTING.md).
+Thank you for considering contributing to Validated DTO for Laravel PHP! You can read the contribution guide [here](CONTRIBUTING.md).
 
 ## Security Vulnerabilities
 
@@ -126,4 +126,4 @@ Please review [our security policy](.github/SECURITY.md) on how to report securi
 
 ## License
 
-Validated DTO for Laravel is open-sourced software licensed under the [MIT license](LICENSE).
+Validated DTO for Laravel PHP is open-sourced software licensed under the [MIT license](LICENSE).

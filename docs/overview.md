@@ -1,8 +1,8 @@
 <div align="center">
-    <img src="/laravel-validated-dto-banner.png" alt="Validated DTO for Laravel" style="width: 520px; max-width: 100%; height: auto; margin-bottom: 2rem;">
+    <img src="/laravel-validated-dto-banner.png" alt="Validated DTO for Laravel PHP" style="width: 520px; max-width: 100%; height: auto; margin-bottom: 2rem;">
 </div>
 
-# Validated DTO for Laravel
+# Validated DTO for Laravel PHP
 
 - [Introduction](#introduction)
 - [Why use this package](#why-use-this-package)
