@@ -4,7 +4,7 @@ const configuredBase = process.env.VITEPRESS_BASE ?? '/'
 const base = configuredBase.endsWith('/') ? configuredBase : `${configuredBase}/`
 
 export default defineConfig({
-  title: 'Validated DTO',
+  title: 'Validated DTO for Laravel PHP',
   description: 'Data Transfer Objects with validation for Laravel applications',
   base,
   head: [
@@ -16,11 +16,11 @@ export default defineConfig({
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
     ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'Validated DTO for Laravel' }],
+    ['meta', { property: 'og:title', content: 'Validated DTO for Laravel PHP' }],
     ['meta', { property: 'og:description', content: 'Data Transfer Objects with validation for Laravel applications' }],
     ['meta', { property: 'og:image', content: 'https://laravel-validated-dto.wendelladriel.com/laravel-validated-dto-banner.png' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Validated DTO for Laravel' }],
+    ['meta', { name: 'twitter:title', content: 'Validated DTO for Laravel PHP' }],
     ['meta', { name: 'twitter:description', content: 'Data Transfer Objects with validation for Laravel applications' }],
     ['meta', { name: 'twitter:image', content: 'https://laravel-validated-dto.wendelladriel.com/laravel-validated-dto-banner.png' }],
   ],

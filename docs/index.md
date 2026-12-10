@@ -7,7 +7,7 @@ hero:
   tagline: Define the data shape once, validate it with the rules you already know, and pass typed objects between requests, jobs, commands, and services.
   image:
     src: /hero.webp
-    alt: Validated DTO for Laravel
+    alt: Validated DTO for Laravel PHP
   actions:
     - theme: brand
       text: Get started
