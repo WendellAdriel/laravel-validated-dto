@@ -4,7 +4,7 @@ description: Guidance for generating, designing, and refactoring ValidatedDTO, S
 metadata:
 ---
 
-# Laravel Validated DTO
+# Validated DTO for Laravel PHP
 
 Use this skill when working with `wendelladriel/laravel-validated-dto`: generating DTO classes, improving existing DTOs, applying attributes and casts, or replacing `FormRequest` validation with DTOs.
 
