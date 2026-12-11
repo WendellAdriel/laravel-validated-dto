@@ -49,3 +49,13 @@ jobs:
 
             - name: Pest Tests 🧫
               run: composer test:unit
+
+    ci-passed:
+        if: always()
+        needs: [test]
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Fail unless every CI job passed
+              if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+              run: exit 1
